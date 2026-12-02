@@ -36,12 +36,12 @@ Pitch locations are seeded from the Chicago Park District facilities dataset on 
 - [x] Reproducible cleaning script (`clean_pitches.py`) producing 249 soccer fields
 - [x] Project repo, README, and documented data limitations
 
-### Phase 2: REST API 🚧
+### Phase 2: REST API ✅ 
 - [X] `GET /pitches` endpoint serving the dataset as JSON
 - [X] Distance search by latitude, longitude, and radius (haversine)
-- [ ] Input validation and basic tests
+- [X] Input validation and basic tests
 
-### Phase 3: Database
+### Phase 3: Database 🚧
 - [ ] Migrate the CSV into PostgreSQL with PostGIS
 - [ ] Spatial queries for "pitches near me"
 
