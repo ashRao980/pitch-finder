@@ -37,8 +37,8 @@ Pitch locations are seeded from the Chicago Park District facilities dataset on 
 - [x] Project repo, README, and documented data limitations
 
 ### Phase 2: REST API 🚧
-- [ ] `GET /pitches` endpoint serving the dataset as JSON
-- [ ] Distance search by latitude, longitude, and radius (haversine)
+- [X] `GET /pitches` endpoint serving the dataset as JSON
+- [X] Distance search by latitude, longitude, and radius (haversine)
 - [ ] Input validation and basic tests
 
 ### Phase 3: Database
