@@ -1,21 +1,13 @@
-# Pitch-Finder
+# Pitch Finder
 
 Find local soccer pitches in Chicago and organize pickup games.
 
-**Status:** In development. The data pipeline is done, and the API is in progress.
-
-## Progress
-
-- [x] Cleaned dataset of 249 Chicago soccer fields 
-- [ ] REST API to list and search pitches by location
-- [ ] Distance-based search ("pitches within 5 km of me")
-- [ ] Map frontend
-- [ ] Pickup game organizing
+**Status:** In development. The data pipeline is done and the API is in progress.
 
 ## Tech Stack
 
 - Python
-- Pandas (data cleaning)
+- pandas (data cleaning)
 - FastAPI + uvicorn (API, in progress)
 - Planned: PostgreSQL + PostGIS, Leaflet, deployment
 
@@ -23,24 +15,41 @@ Find local soccer pitches in Chicago and organize pickup games.
 
 Pitch locations are seeded from the Chicago Park District facilities dataset on the [Chicago Data Portal](https://data.cityofchicago.org/), which reflects facilities as of 2016.
 
-- `clean_pitches.py` keeps the rows where the facility is a football/soccer combo field (249 of 4,467) and writes `data/pitches.csv`.
-  
+- `clean_pitches.py` keeps the football/soccer combo fields (249 of 4,467 rows) and writes `data/pitches.csv`.
 - Columns: `id`, `pitch_name`, `lat`, `lng`, `surface_type`, `is_indoor`, `has_lights`, `is_free`, `source`.
-  
 - `surface_type`, `is_indoor`, `has_lights`, and `is_free` are intentionally empty because the source data doesn't include them. Empty means unknown, not "no".
 
-  
+**Limitations:** The data is from 2016, so some fields may have closed and new ones may be missing. Phase 4 addresses this by cross-checking against current Park District programs and OpenStreetMap.
 
-**Limitations: Since the data is from 2016, it may not have some of the latest parks, but I'm going with the assumption that all the parks built by 2016 still exist or at least a good majority of them exist. 
+## Roadmap
 
+### Phase 1: Data Foundation ✅
+- [x] Source Chicago Park District facilities data
+- [x] Reproducible cleaning script (`clean_pitches.py`) producing 249 soccer fields
+- [x] Project repo, README, and documented data limitations
 
+### Phase 2: REST API 🚧
+- [ ] `GET /pitches` endpoint serving the dataset as JSON
+- [ ] Distance search by latitude, longitude, and radius (haversine)
+- [ ] Input validation and basic tests
 
+### Phase 3: Database
+- [ ] Migrate the CSV into PostgreSQL with PostGIS
+- [ ] Spatial queries for "pitches near me"
 
+### Phase 4: Data Quality
+- [ ] Enrich pitches (lights, surface) using OpenStreetMap
+- [ ] Cross-check against current Park District soccer programs
+- [ ] Spot-check pitches against satellite imagery and flag stale records
 
+### Phase 5: Frontend
+- [ ] Interactive map (Leaflet) showing nearby pitches
+- [ ] Search by location and filters
 
+### Phase 6: Pickup Games
+- [ ] Create and join games at a pitch
+- [ ] User accounts
 
-
-
-
-
-
+### Phase 7: Deployment
+- [ ] Deploy API, database, and frontend
+- [ ] Automated tests and CI
