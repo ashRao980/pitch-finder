@@ -1,4 +1,11 @@
 # Pitch Finder
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
+![Status](https://img.shields.io/badge/status-in%20development-orange)
+![Phase](https://img.shields.io/badge/phase-2%20of%207-blue)
+![PostGIS](https://img.shields.io/badge/PostGIS-planned-lightgrey)
+
 
 Find local soccer pitches in Chicago and organize pickup games.
 
@@ -19,7 +26,9 @@ Pitch locations are seeded from the Chicago Park District facilities dataset on 
 - Columns: `id`, `pitch_name`, `lat`, `lng`, `surface_type`, `is_indoor`, `has_lights`, `is_free`, `source`.
 - `surface_type`, `is_indoor`, `has_lights`, and `is_free` are intentionally empty because the source data doesn't include them. Empty means unknown, not "no".
 
+[!WARNING]
 **Limitations:** The data is from 2016, so some fields may have closed and new ones may be missing. Phase 4 addresses this by cross-checking against current Park District programs and OpenStreetMap.
+
 
 ## Roadmap
 
