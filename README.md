@@ -41,11 +41,11 @@ Pitch locations are seeded from the Chicago Park District facilities dataset on 
 - [X] Distance search by latitude, longitude, and radius (haversine)
 - [X] Input validation and basic tests
 
-### Phase 3: Database 🚧
-- [ ] Migrate the CSV into PostgreSQL with PostGIS
-- [ ] Spatial queries for "pitches near me"
+### Phase 3: Database ✅
+- [X] Migrate the CSV into PostgreSQL with PostGIS
+- [X] Spatial queries for "pitches near me"
 
-### Phase 4: Data Quality
+### Phase 4: Data Quality 🚧
 - [ ] Enrich pitches (lights, surface) using OpenStreetMap
 - [ ] Cross-check against current Park District soccer programs
 - [ ] Spot-check pitches against satellite imagery and flag stale records
@@ -61,3 +61,5 @@ Pitch locations are seeded from the Chicago Park District facilities dataset on 
 ### Phase 7: Deployment
 - [ ] Deploy API, database, and frontend
 - [ ] Automated tests and CI
+
+ 
