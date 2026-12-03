@@ -14,7 +14,7 @@ Find local soccer pitches in Chicago and organize pickup games.
 
 - Python
 - pandas (data cleaning ONLY)
-- FastAPI + uvicorn (API, in progress)
+- FastAPI + uvicorn 
 - PostgreSQL + PostGIS
 - psycopg
 - pytest
