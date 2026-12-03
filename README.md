@@ -32,13 +32,6 @@ Pitch locations are seeded from the Chicago Park District facilities dataset on 
 **Limitations:** The data is from 2016, so some fields may have closed and new ones may be missing. Phase 4 addresses this by cross-checking against current Park District programs and OpenStreetMap.
 
 
-## How to Run 
-1. Start Postgres container 
-2. Apply schema.sql 
-3. Run load_pitches.py 
-4. Start FastAPI or run pytest 
-
-
 
 
 ## Roadmap
